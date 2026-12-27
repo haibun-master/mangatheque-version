@@ -1,7 +1,7 @@
 {
   "android": {
-    "version": "",
-    "downloadUrl": "",
-    "sha256": ""
+    "version": "1.0.4",
+    "downloadUrl": "https://github.com/haibun-master/mangatheque-version/releases/download/v1.0.4/mangatheque-1.0.4.apk",
+    "sha256": "9707b3c92e6930c1838224e22e6b2737b766d4a376a3bb599bcbcfbc72f83da0"
   }
 }
